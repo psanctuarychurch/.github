@@ -83,6 +83,7 @@ Co-Authored-By: Codex · CodexCloud · OpenAI [<model>]
 
 ## 🔗 More
 
+- [Joining us in Linear](JOINING-US-IN-LINEAR.md): what you will see when a steward invites you to the church's list of work
 - [Many AI tools, one team](https://github.com/drasticstatic/my-template/blob/main/walkthroughs/MANY-AI-TOOLS-ONE-TEAM.md)
 - Connect a tool:
   [Firecrawl](https://github.com/drasticstatic/my-template/blob/main/walkthroughs/CONNECT-FIRECRAWL.md) ·
