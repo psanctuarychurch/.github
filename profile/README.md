@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/psanctuarychurch/.github/main/profile/assets/banner-spore.svg">
-    <img alt="Psanctuary Church on GitHub: the church's home on GitHub, kept in order and out in the open. Rooted in sincerity, cultivated by the mushroom." src="https://raw.githubusercontent.com/psanctuarychurch/.github/main/profile/assets/banner-paper.svg" width="100%">
+    <img alt="Psanctuary Church on GitHub: a violet spore print with a gold ring, seen as a rose window inside a pointed arch; gold light falls across a stone floor, two candles burn beside it, and the same threads of mycelium run beneath the floor. The church's home on GitHub, kept in order and out in the open. Rooted in sincerity, cultivated by the mushroom." src="https://raw.githubusercontent.com/psanctuarychurch/.github/main/profile/assets/banner-paper.svg" width="100%">
   </picture>
 </p>
 
