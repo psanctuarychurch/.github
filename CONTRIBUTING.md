@@ -71,8 +71,8 @@ Co-Authored-By: <helper> · <tool> · <company> [<model>]
 
 Open an issue on the repository, or look in [CONTACTS.md](https://github.com/psanctuarychurch/.github/blob/main/CONTACTS.md).
 
-Questions about the church itself are best sent through
-[its contact page](https://www.psanctuary.org/contact).
+Questions about the church itself are best sent to
+[info@psanctuary.org](mailto:info@psanctuary.org), or through [its contact page](https://www.psanctuary.org/contact).
 
 ## Licences
 
