@@ -27,9 +27,10 @@
 | | Where | What it holds |
 |---|---|---|
 | <img src="assets/icons/user-round.svg" width="16" height="16" alt=""> | [`profile/`](profile/) | the organisation page GitHub shows, with its banners; [`psanctuarychurch.github.io`](https://github.com/psanctuarychurch/psanctuarychurch.github.io) copies its README from here every hour |
-| <img src="assets/icons/presentation.svg" width="16" height="16" alt=""> | [`decks/`](decks/) | the welcome deck, as markdown, HTML and PDF |
+| <img src="assets/icons/presentation.svg" width="16" height="16" alt=""> | [`decks/`](decks/) | the welcome deck, as markdown, HTML and PDF; and [how a helper works here](decks/for-the-community.marp.pdf) ([source](decks/for-the-community.marp.md)) |
 | <img src="assets/icons/footprints.svg" width="16" height="16" alt=""> | [`ONBOARDING.md`](ONBOARDING.md) | for anyone who has joined: two-factor sign-in, connecting a helper, how the work is done |
 | <img src="assets/icons/git-pull-request.svg" width="16" height="16" alt=""> | [`CONTRIBUTING.md`](CONTRIBUTING.md) | the default contributing guide for repositories here that have none of their own |
+| <img src="assets/icons/git-pull-request.svg" width="16" height="16" alt=""> | [`COACH.md`](COACH.md) | for a helper or a person arriving: who looks after this home, how a change travels, what a helper never does |
 | <img src="assets/icons/shield-check.svg" width="16" height="16" alt=""> | [`SECURITY.md`](SECURITY.md) | how to report a security problem |
 | <img src="assets/icons/message-circle-question.svg" width="16" height="16" alt=""> | [`CONTACTS.md`](CONTACTS.md) | how to reach the church: the addresses and channels it publishes |
 | <img src="assets/icons/link.svg" width="16" height="16" alt=""> | [`SOCIAL-PREVIEWS.md`](SOCIAL-PREVIEWS.md) | how to refresh link previews in chat apps, and the share-image ledger |

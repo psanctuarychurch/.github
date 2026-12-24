@@ -41,6 +41,18 @@ As psanctuary.org's [Contact page](https://www.psanctuary.org/contact) lists the
 | [Psanctuary Church AstroLog](https://psanctuarychurch.github.io/changelog-astro-public/) | The plain-language record of what changed here, and who did the work |
 | [psanctuary on GitHub](https://psanctuary.github.io/) | The sibling organization: the decentralized, playful side |
 
+## Officers, as the church's own page names them
+
+From [psanctuary.org/about](https://www.psanctuary.org/about), read 2026-12-23. To reach any of them, use the
+[contact form](https://www.psanctuary.org/contact) and say who it is for.
+
+| Role | Name |
+|---|---|
+| Board President, co-founder and Founding Minister | Eric Osborne |
+| Executive Director, Board Vice President and co-founder | Courtney Rose |
+| Board Secretary | Cyndi Young |
+| Board Treasurer | Greg Pentecost |
+
 ## 🛠️ These pages
 
 Something broken or unclear on the church's GitHub pages? Write to
